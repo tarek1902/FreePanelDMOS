@@ -12,13 +12,9 @@ rm -rf "$PLUGIN_DIR"
 
 # إنشاء كافة المجلدات والهيكلية الأساسية والفرعية للصور والأقسام
 mkdir -p "$PLUGIN_DIR"
-mkdir -p "$PLUGIN_DIR/images-hd"
 mkdir -p "$PLUGIN_DIR/images"
 mkdir -p "$PLUGIN_DIR/plugins"
-mkdir -p "$PLUGIN_DIR/skins/fhd"
 mkdir -p "$PLUGIN_DIR/skins/hd"
-mkdir -p "$PLUGIN_DIR/menus"
-mkdir -p "$PLUGIN_DIR/picfold"
 mkdir -p "$PLUGIN_DIR/locale/ar/LC_MESSAGES"
 echo "Downloading plugin core files..."
 wget -O "$PLUGIN_DIR/plugin.py" "$BASE_URL/plugin.py"
