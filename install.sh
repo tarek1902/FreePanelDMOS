@@ -14,15 +14,15 @@ rm -rf "$PLUGIN_DIR"
 mkdir -p "$PLUGIN_DIR"
 mkdir -p "$PLUGIN_DIR/images"
 mkdir -p "$PLUGIN_DIR/plugins"
-mkdir -p "$PLUGIN_DIR/skins/hd"
 mkdir -p "$PLUGIN_DIR/locale/ar/LC_MESSAGES"
 echo "Downloading plugin core files..."
 wget -O "$PLUGIN_DIR/plugin.py" "$BASE_URL/plugin.py"
-wget -O "$PLUGIN_DIR/Console.pyc" "$BASE_URL/Console.pyc"
+wget -O "$PLUGIN_DIR/plugin.pyo" "$BASE_URL/plugin.pyo"
 wget -O "$PLUGIN_DIR/Console.py" "$BASE_URL/Console.py"
+wget -O "$PLUGIN_DIR/Console.pyo" "$BASE_URL/Console.pyo"
 wget -O "$PLUGIN_DIR/plugin.png" "$BASE_URL/plugin.png"
 wget -O "$PLUGIN_DIR/__init__.py" "$BASE_URL/__init__.py"
-wget -O "$PLUGIN_DIR/__init__.pyc" "$BASE_URL
+wget -O "$PLUGIN_DIR/__init__.pyo" "$BASE_URL__init__.pyo
 wget -O "$PLUGIN_DIR/locale/ar/LC_MESSAGES/EmilPanelPro.mo" "$BASE_URL
 wget -O "$PLUGIN_DIR/locale/ar/LC_MESSAGES/EmilPanelPro.po" "$BASE_URL
 
