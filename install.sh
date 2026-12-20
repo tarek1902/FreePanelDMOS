@@ -1,10 +1,10 @@
 #!/bin/sh
 
-PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/Free-Panel"
-BASE_URL="https://raw.githubusercontent.com/tarek1902/Free-Panel/refs/heads/main"
+PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/FreePanelDMOS"
+BASE_URL="https://raw.githubusercontent.com/tarek1902/FreePanelDMOS/refs/heads/main"
 
 echo "========================================="
-echo "    Installing Free-Panel..."
+echo "    Installing FreePanelDMOS..."
 echo "========================================="
 
 # حذف المجلد القديم لضمان نظافة التثبيت
@@ -71,7 +71,7 @@ wait
 #!/bin/sh
 #
 
-wget -O /tmp/menu_panel.tar.gz "https://github.com/tarek1902/Free-Panel/raw/main/menu_panel.tar.gz"
+wget -O /tmp/menu_panel.tar.gz "https://github.com/tarek1902/FreePanelDMOS/raw/main/menu_panel.tar.gz"
 
 tar -xzf /tmp/menu_panel.tar.gz -C /
 
