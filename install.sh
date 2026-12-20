@@ -22,16 +22,9 @@ wget -O "$PLUGIN_DIR/Console.pyc" "$BASE_URL/Console.pyc"
 wget -O "$PLUGIN_DIR/Console.py" "$BASE_URL/Console.py"
 wget -O "$PLUGIN_DIR/plugin.png" "$BASE_URL/plugin.png"
 wget -O "$PLUGIN_DIR/__init__.py" "$BASE_URL/__init__.py"
-wget -O "$PLUGIN_DIR/menus/NewOeSk.py" "$BASE_URL/NewOeSk.png"
-wget -O "$PLUGIN_DIR/menus/NewOeSk.pyc" "$BASE_URL
-wget -O "$PLUGIN_DIR/menus__init__.py" "$BASE_URL
 wget -O "$PLUGIN_DIR/__init__.pyc" "$BASE_URL
-wget -O "$PLUGIN_DIR/skis/fhd/Console.xml" "$BASE_URL
-wget -O "$PLUGIN_DIR/skis/fhd/Free-Panel.xml" "$BASE_URL
-wget -O "$PLUGIN_DIR/skis/hd/Console.xml" "$BASE_URL
-wget -O "$PLUGIN_DIR/skis/hd/Free-Panel.xml" "$BASE_URL
-wget -O "$PLUGIN_DIR/locale/ar/LC_MESSAGES/Free-Panel.mo" "$BASE_URL
-
+wget -O "$PLUGIN_DIR/locale/ar/LC_MESSAGES/EmilPanelPro.mo" "$BASE_URL
+wget -O "$PLUGIN_DIR/locale/ar/LC_MESSAGES/EmilPanelPro.po" "$BASE_URL
 
 echo "Downloading main images and logos..."
 wget -O "$PLUGIN_DIR/images/logo.png" "$BASE_URL/images/logo.png"
