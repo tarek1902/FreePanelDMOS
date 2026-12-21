@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-BASE="https://raw.githubusercontent.com/tarekzoka/TiviMateE2/refs/heads/main"
+BASE="https://raw.githubusercontent.com/FreePanelDMOS./refs/heads/main"
 DEB="enigma2-plugin-extensions-freepaneldmos_v1.0_all.deb"
 
 echo
