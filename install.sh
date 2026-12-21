@@ -12,7 +12,8 @@ rm -rf "$PLUGIN_DIR"
 
 # إنشاء كافة المجلدات والهيكلية الأساسية والفرعية للصور والأقسام
 mkdir -p "$PLUGIN_DIR"
-mkdir -p "$PLUGIN_DIR/icons"
+mkdir -p "$PLUGIN_DIR/images"
+mkdir -p "$PLUGIN_DIR/locale/ar/LC_MESSAGES"
 echo "Downloading plugin core files..."
 wget -O "$PLUGIN_DIR/plugin.py" "$BASE_URL/plugin.py"
 wget -O "$PLUGIN_DIR/plugin.pyo" "$BASE_URL/plugin.pyo"
@@ -24,10 +25,22 @@ wget -O "$PLUGIN_DIR/Console.pyo" "$BASE_URL/Console.pyo"
 
 
 echo "Downloading section icons..."
-wget -O "$PLUGIN_DIR/icons/background.png" "$BASE_URL/icons/background.png"
-wget -O "$PLUGIN_DIR/icons/checked.png" "$BASE_URL/icons/checked.png"
-wget -O "$PLUGIN_DIR/icons/unchecked.png" "$BASE_URL/icons/unchecked.png"
-
+wget -O "$PLUGIN_DIR/images/background.png" "$BASE_URL/images/background.png"
+wget -O "$PLUGIN_DIR/images/checked.png" "$BASE_URL/images/checked.png"
+wget -O "$PLUGIN_DIR/images/unchecked.png" "$BASE_URL/images/unchecked.png"
+wget -O "$PLUGIN_DIR/images/background.png" "$BASE_URL/images/background.png"
+wget -O "$PLUGIN_DIR/images/checked.png" "$BASE_URL/images/checked.png"
+wget -O "$PLUGIN_DIR/images/unchecked.png" "$BASE_URL/images/unchecked.png"
+wget -O "$PLUGIN_DIR/images/background.png" "$BASE_URL/images/background.png"
+wget -O "$PLUGIN_DIR/images/checked.png" "$BASE_URL/images/checked.png"
+wget -O "$PLUGIN_DIR/images/unchecked.png" "$BASE_URL/images/unchecked.png"
+wget -O "$PLUGIN_DIR/images/background.png" "$BASE_URL/images/background.png"
+wget -O "$PLUGIN_DIR/images/checked.png" "$BASE_URL/images/checked.png"
+wget -O "$PLUGIN_DIR/images/unchecked.png" "$BASE_URL/images/unchecked.png"
+wget -O "$PLUGIN_DIR/images/background.png" "$BASE_URL/images/background.png"
+wget -O "$PLUGIN_DIR/images/checked.png" "$BASE_URL/images/checked.png"
+wget -O "$PLUGIN_DIR/locale/ar/LC_MESSAGES/EmilPanelPro.mo" "$BASE_URL/locale/ar/LC_MESSAGES/EmilPanelPro.mo"
+wget -O "$PLUGIN_DIR/locale/ar/LC_MESSAGES/EmilPanelPro.po" "$BASE_URL/locale/ar/LC_MESSAGES/EmilPanelPro.po"
 
 # تنظيف ملفات البايثون المؤقتة
 find "$PLUGIN_DIR" -name "*.pyc" -delete 2>/dev/null
