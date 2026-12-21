@@ -1,7 +1,7 @@
 #!/bin/sh
 
-PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/smartpanelfree"
-BASE_URL="https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/SMART/"
+PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/FreePanelDMOS"
+BASE_URL="https://raw.githubusercontent.com/tarek1902/FreePanelDMOS/refs/heads/main/"
 
 echo "========================================="
 echo "    Installing smartpanelfree..."
