@@ -15,7 +15,7 @@ from Plugins.Plugin import PluginDescriptor
 from enigma import ePoint, eTimer, quitMainloop
 from Screens.Standby import TryQuitMainloop
 
-PLUGIN_PATH = resolveFilename(SCOPE_PLUGINS, "Extensions/EmilPanelPro")
+PLUGIN_PATH = resolveFilename(SCOPE_PLUGINS, "Extensions/FreePanelDMOS")
 PLUGIN_VERSION = "1.0"
 PLUGIN_DESC = "Emil Panel Pro - Enigma2 Tools"
 
@@ -33,7 +33,7 @@ import os
 PLUGIN_PATH = "/usr/lib/enigma2/python/Plugins/Extensions/FreePanelDMOS/images"
 
 HD_SKIN = """
-<screen position="center,center" size="1280,720" title="Emil Panel Pro">
+<screen position="center,center" size="1280,720" title="FreePanelDMOS">
     <ePixmap position="0,0" zPosition="0" size="1280,720" pixmap="%s/panel.png" transparent="1" alphatest="blend" />
     <eLabel position="0,0" zPosition="-10" size="1280,720" backgroundColor="black" />
     <widget name="frame" position="60,150" size="100,100" pixmap="%s/pic_frame2.png" zPosition="3" transparent="1" alphatest="blend" />
@@ -57,7 +57,7 @@ HD_SKIN = """
 """
 
 FHD_SKIN = """
-<screen position="center,center" size="1920,1080" title="Emil Panel Pro">
+<screen position="center,center" size="1920,1080" title="FreePanelDMOS">
     <ePixmap position="0,0" zPosition="0" size="1920,1080" pixmap="%s/panel.png" transparent="1" alphatest="blend" />
     <eLabel position="0,0" zPosition="-10" size="1920,1080" backgroundColor="black" />
     <widget name="frame" position="100,210" size="150,150" pixmap="%s/pic_frame2.png" zPosition="3" transparent="1" alphatest="blend" />
