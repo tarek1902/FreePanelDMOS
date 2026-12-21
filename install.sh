@@ -4,7 +4,7 @@ PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/FreePanelDMOS"
 BASE_URL="https://raw.githubusercontent.com/tarek1902/FreePanelDMOS/refs/heads/main/"
 
 echo "========================================="
-echo "    Installing smartpanelfree..."
+echo "    Installing FreePanelDMOS..."
 echo "========================================="
 
 # حذف المجلد القديم لضمان نظافة التثبيت
