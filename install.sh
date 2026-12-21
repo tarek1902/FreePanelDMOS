@@ -22,8 +22,6 @@ wget -O "$PLUGIN_DIR/__init__.py" "$BASE_URL/__init__.py"
 wget -O "$PLUGIN_DIR/__init__.pyo" "$BASE_URL/__init__.pyo"
 wget -O "$PLUGIN_DIR/Console.py" "$BASE_URL/Console.py"
 wget -O "$PLUGIN_DIR/Console.pyo" "$BASE_URL/Console.pyo"
-
-
 echo "Downloading section icons..."
 wget -O "$PLUGIN_DIR/images/background.png" "$BASE_URL/images/background.png"
 wget -O "$PLUGIN_DIR/images/back.png" "$BASE_URL/images/back.png"
