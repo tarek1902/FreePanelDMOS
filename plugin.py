@@ -371,7 +371,9 @@ class PanelsPanel(Screen):
         
         self.panels = [
             ("Ajpanel", "wget http://dreambox4u.com/emilnabil237/plugins/ajpanel/installer1.sh -O - | /bin/sh"),
-            ("AjPanel Custom Menu All Panels", "wget https://dreambox4u.com/emilnabil237/plugins/ajpanel/emil-panel-all.sh -O - | /bin/sh"),
+            ("mizou1984store", "wget  https://raw.githubusercontent.com/tarek1902/mizou1984store/refs/heads/main/UScriptFinalV.sh -O - | /bin/sh"),
+            ("AjPanel Custom Menu All Panels", "wget https://raw.githubusercontent.com/tarekzoka/ajpanel/refs/heads/main/ajpanel_menu1.sh -O - | /bin/sh"),
+            ("FreePanelDMOS", "wget https://raw.githubusercontent.com/tarek1902/FreePanelDMOS/refs/heads/main/install.sh -O - | /bin/sh"),            
             ("Panel Lite By Emil Nabil", "wget https://dreambox4u.com/emilnabil237/plugins/ajpanel/new/emil-panel-lite.sh -O - | /bin/sh"),
             ("dreamosat-downloader", "wget https://dreambox4u.com/emilnabil237/plugins/dreamosat-downloader/installer.sh -O - | /bin/sh"),
             ("EmilPanelpro", "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/EmilPanelPro/emilpanelpro.sh -O - | /bin/sh"),           
